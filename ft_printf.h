@@ -6,7 +6,7 @@
 /*   By: afaghaja <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/02/13 18:06:17 by afaghaja          #+#    #+#             */
-/*   Updated: 2026/02/17 21:19:02 by afaghaja         ###   ########.fr       */
+/*   Updated: 2026/02/18 18:21:54 by afaghaja         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -23,7 +23,7 @@
 int	ft_printf(const char *a, ...);
 int	ft_putchar(char c);
 int	ft_putnbr(int n);
-int	ft_po_hex(unsigned long n, char c);
+int	ft_hex(unsigned long n, char c);
 int	ft_unsigned_putnbr(int n);
 int	ft_put_string(char *a);
 
