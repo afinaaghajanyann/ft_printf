@@ -6,7 +6,7 @@
 /*   By: afaghaja <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/02/13 17:43:07 by afaghaja          #+#    #+#             */
-/*   Updated: 2026/02/18 19:23:57 by afaghaja         ###   ########.fr       */
+/*   Updated: 2026/02/19 18:36:33 by afaghaja         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,18 +18,16 @@ static int	helper(char c, va_list args)
 		return (ft_putchar(va_arg(args, int)));
 	else if (c == 's')
 		return (ft_put_string(va_arg(args, char *)));
-	else if (c == 'd')
-		return (ft_putnbr(va_arg(args, int)));
-	else if (c == 'i')
+	else if (c == 'd' || c == 'i')
 		return (ft_putnbr(va_arg(args, int)));
 	else if (c == 'u')
-		return (ft_unsigned_putnbr(va_arg(args, int)));
+		return (ft_unsigned_putnbr(va_arg(args, unsigned int)));
 	else if (c == 'x' || c == 'X')
-		return (ft_min_hex(va_arg(args, int), c));
+		return (ft_hex(va_arg(args, unsigned int), c));
 	else if (c == 'p')
 		return (ft_ppo(va_arg(args, void *)));
 	else if (c == '%')
-		return (ft_return_percent(va_arg(args, int)));
+		return (ft_putchar('%'));
 	return (0);
 }
 

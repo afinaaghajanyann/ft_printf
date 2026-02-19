@@ -6,7 +6,7 @@
 /*   By: afaghaja <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/02/17 16:12:23 by afaghaja          #+#    #+#             */
-/*   Updated: 2026/02/18 18:21:45 by afaghaja         ###   ########.fr       */
+/*   Updated: 2026/02/19 14:46:51 by afaghaja         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -22,7 +22,7 @@ int	ft_hex(unsigned long n, char c)
 	count = 0;
 	str1 = "0123456789abcdef";
 	str2 = "0123456789ABCDEF";
-	if (n > 16)
+	if (n >= 16)
 		count += ft_hex(n / 16, c);
 	count++;
 	if (c == 'x')
